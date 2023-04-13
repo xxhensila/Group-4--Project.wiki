@@ -35,7 +35,33 @@ Requirements should satisfy some criteria in order for them to be efficient. Thi
 * Verifiability
 
 # Week 3
-[Week 3 Report ... ]
+The third meeting was more detailed compared to the first meetings in terms of decisions and project organization. We discussed about the division of the tasks for each member in overall for the project and we thought that each of us will work with his/her own task week by week until we get a final product. So, our weekly tasks from now on will be progress of our general task for the project. 
+
+Some of the other decisions made are:
+
+* The website will have 3 main modules: Admin, Customer and Furnitor.
+* Website’s logo was finished.
+* Some CSS bootstraps and CSS elements were chosen.
+* There were made some specifications about the index page and where it sends you.
+
+My task for the whole project will be worked together with Klea Karaj and Xhensila Hoxha and it consists of:
+
+* Customer’s back-end code
+* Admin and Furnitor front-end and back-end code
+* Implement payment methods
+* Requirements analysis
+* Create Behavioral and Structural Diagrams  
+
+My task for this week is to make a general research and get information on the types of diagrams. There are several types of diagrams, some of which I am listing below:
+
+1.	Behavioral diagrams
+2.	Use Case diagrams
+3.	Activity diagrams
+4.	State diagrams
+5.	Sequence diagrams
+6.	Collaboration diagrams
+7.	Data Flow diagrams
+
 
 # Week 4
 [Week 4 Report ... ]
