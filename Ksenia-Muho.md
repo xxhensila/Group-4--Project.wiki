@@ -12,7 +12,27 @@ We decided to make a short research on the pages and sections of the website, so
 
 
 # Week 2
-[Week 2 Report ... ]
+The second meeting consisted of discussions about the technology that is going to be used for the project and the website’s main pages taking in consideration the research that was made. We designed the group logo and we will finish designing the website logo as well, because we have some ideas in progress.
+
+Regarding the website, we thought of some pages that will be included such as shop page, basket page, reviews page etc. Furthermore, we are thinking of implementing two other modules other than user which will be specified later. As for the front-end part, we decided to use HTML, CSS, JavaScript (jQuery), Bootstraps; and for the back-end we will use mostly PHP and MySQL to link the database.
+
+My task for the upcoming week is to give general information on the types of requirements together with Era Alcani and Klea Karaj. 
+
+There are several types of requirements:
+
+* User Requirements
+* System Requirements
+* Functional Requirements
+* Non-functional Requirements
+* Domain Requirements
+
+Requirements should satisfy some criteria in order for them to be efficient. This is also known as requirements checking:
+
+* Validity
+* Consistency
+* Completeness
+* Realism
+* Verifiability
 
 # Week 3
 [Week 3 Report ... ]
