@@ -24,7 +24,8 @@ Some decision were made during this weeks meeting which are:
 3. Authentication on Register and Log In page
 4. The website's main pages
 
-For the moment we have thought only of having 2 modules which are the: admin,user
+For the moment we have thought only of having 2 modules which are the: admin,user.
+I came up with the idea of creating a module for furnitors but it will be discussed more next week.
 
 Admins will able to create, read, update and delete data.
 Users will be able to buy the producs he/she wants.
