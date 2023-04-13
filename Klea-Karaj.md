@@ -31,7 +31,6 @@ Users will be able to buy the producs he/she wants.
 
 The website's main page will have:
 1. Index
----> Index will include:
      - Basket page
      - User Profile
      - Pastry Categories 
