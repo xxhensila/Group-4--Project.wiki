@@ -74,7 +74,25 @@ My main focus will be on External Requirements which are:
 Also a research for the Domain Requirements
 
 # Week 3
-[Week 3 Report ... ]
+In the third week we created the main logo and got the final view of the Index page (Customer View). We all decided that it is better for each of us to work individually on different tasks in order to get the final product.
+
+As last week we thought of adding other modules to our website we came up with the idea of the "Furnitors".
+
+For implementation we chose:
+
+Bootstrap 3,TouchSpin
+Oxygen Free responsive HTML5 Bootstrap template.
+
+We got more detailed when it came to the website's view.
+
+My task for this week is to create a Furitor's module view (Sketch)
+Then as an overall task I was assigned to work with Xhensila Hoxha and Ksenia Muho.
+Our tasks are:
+- Customer's Back End Code
+- Admin and Furnitor Back& Front End Code
+- Implementing Payment Methods
+- Requirements Analysis
+- Create Behavioral Diagrams and Structural Diagrams
 
 # Week 4
 [Week 4 Report ... ]
