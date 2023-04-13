@@ -6,10 +6,26 @@ During our meeting on March 23rd, we discussed project ideas and made decisions 
 While no specific tasks were assigned, we made important decisions, such as appointing Xhensila Hoxha as team leader and deciding on the project topic as a Pastry Shop with the website name "Cake My Day". We also planned for weekly meetings where everyone will have assigned roles, and provide weekly reports on GitHub. 
 
 # Week 2
-[Week 2 Report ... ]
+During the second meeting, we discussed the technology that will be used for the project and the main pages of the website, based on the research conducted. We also designed the group logo, and we are currently working on the website logo with some ideas in progress.
+
+In terms of website pages, we have planned for a shop page, basket page, reviews page, and other modules that will be specified later. We discussed about the programming languages we were going to use for this project and we decided that for the front-end to use HTML, CSS, JavaScript (jQuery), and Bootstraps, while for the back-end, we will primarily use PHP and MySQL to link the database.
+
+For the upcoming week, my task, together with Ksenia Muho and Klea Karaj, is to provide general information on the types of requirements where we would collect and organize information about requirements.
+
+There are several types of requirements:
+- User Requirements
+- System Requirements
+- Functional Requirements
+- Non-functional Requirements
+- Domain Requirements
 
 # Week 3
-[Week 3 Report ... ]
+During the third meeting, we delved into more details in terms of decision-making and project organization. We discussed and assigned tasks to each team member for the overall project, with the plan to work on our individual tasks on a weekly basis until we complete the final product. Our weekly tasks will now focus on progressing our assigned tasks for the project. 
+
+We also finalized the design of the main logo and made decisions on the CSS bootstraps and elements that will be used in the project. Furthermore, we decided on the three user modules for the website, which include Admin, Customer, and Furnitor(Pastry Supplier). 
+
+My work for the whole project is to find all types of requirements, create Entity Diagrams. 
+My tasks for this week is to work in progress for the project's Requirements
 
 # Week 4
 [Week 4 Report ... ]
