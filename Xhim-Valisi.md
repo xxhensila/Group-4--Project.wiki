@@ -14,7 +14,7 @@ In terms of the website, we've come up with a few pages that we plan to include,
 * We reached a consensus to utilize HTML, CSS, JavaScript (jQuery), and Bootstrap for the front-end development, while relying primarily on PHP for the back-end, with a MySQL database integrated.
 
 For this week my task is Research for Front End Bootstraps that we can use for the main view.
-Conducting research for front-end Bootstrap frameworks that can be used for the main view of a pastry shop website i can yield various options.
+Conducting research for front-end Bootstrap frameworks that can be used for the main view of a pastry shop website i yield various options.
 # Week 3
 The third meeting was more focused on making detailed decisions and organizing the project compared to the initial meetings. We discussed the allocation of tasks for each team member throughout the entire project, and it was decided that each member would work on their assigned task on a weekly basis until the final product is completed. This means that our weekly tasks moving forward will be dedicated to making progress on our respective tasks for the overall project.
 
