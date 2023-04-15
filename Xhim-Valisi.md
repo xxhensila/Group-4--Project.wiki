@@ -27,7 +27,7 @@ During the meeting, the following topics were discussed:
 5. Final decision on the three user modules.
 6. Discussion on the front-end sketches for the website.
 
-For this week, my assigned task is to create a comprehensive description of the "Implementation technology" where i have conduct on some examples of implemetation technology.
+For this week, my assigned task is to provide general information on the actions that can be taken from each module for the "Pastry Shop" website for three different user roles: Customer User, Admin User, and Pastry Supplier User.
 
 # Week 4
 
