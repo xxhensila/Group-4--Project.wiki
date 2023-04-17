@@ -34,6 +34,8 @@ During the meeting we discussed about:
   - Discussion on the types of the diagrams.
   - Discussion on the Customer's Front View progress.
   - A detailed discussion on the Admin and Supplier roles and actions.
+
+
 My work is to finish with the requirements. Everything is going well just some other adjustments and the requirements are ready.
 After finishing with them we can start and work for the diagrams.
 
