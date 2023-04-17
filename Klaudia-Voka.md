@@ -38,12 +38,12 @@ In this task I have to work with Klea Vreto and Elison Gramo .The work that the 
 In the third meeting we have disscused the main loge of the website and  We discussed about the division of the tasks for each member .We also have created the final view of the Index page.The weekly tasks from now on will be progress of our general task for the project.
 
 Decisions Made:
+
 		> Website's main Logo was designed and finished.
 		>  After a general discussion on the main requirements for the project, it was decided that this task was going to be given to one of the members of the group, to be finished within the next week.
 	        > We choose some css bootstraps and css elements for the project, including here:
 	Bootstrap 3; Bootstrap TouchSpin
 	Oxygen Free responsive HTML5 Bootstrap template
-
 		>  We decided that the website's 3 main modules are going to be:
 	Admin (CRUD).
 	Customer.
