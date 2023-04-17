@@ -64,7 +64,25 @@ My task for this week is to make a general research and get information on the t
 
 
 # Week 4
-[Week 4 Report ... ]
+During our fourth meeting, we discussed about the project’s requirements which we are currently working with. Since after the requirements are done, we will start working on diagrams, we had a long discussion concentrated on them and how we will proceed.
+
+We also had a detailed discussion on the roles and actions of Admin and Supplier, their pages’ views and how back-end and front-end will be connected theoretically. 
+
+
+We made some important decisions regarding our progress and our plans for the upcoming weeks such as:
+
+* Re-Check the requirements and give a final touch.
+
+* Start working with the diagrams as soon as the requirements are finished.
+
+* Start working with Admin and Supplier pages.
+
+* Include a “Review” section in Customer’s View.
+
+My task for this week is to start working with the diagrams. 
+
+I have already started working because the most of the requirements are done and we can use them to create the diagrams. More progress will be made in the upcoming days.
+
 
 # Week 5
 [Week 5 Report ... ]
