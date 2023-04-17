@@ -58,8 +58,9 @@ My work for this week : Executive Summary of the Project,  Product/ Service Desc
 During our fourth meeting we discussed about the project’s requirements which we are currently working with , we also discussed on the types of the diagrams and on the Costumers Front View progress. After that we view the sketches for the two types of users.
 
 Decisions Made:
+
 		>  After viewing the sketches for the two other types of users (Admin, Supplier), it was decided to start soon the code for both of them. 
-		>  We decided to start the work on the diagrams as soon as Era will finish her task on delivering all the types of requirements.
+		>  We decided to start the work on the diagrams.
 		>  We also gave a final decision on including a "Review" section in the Customer's Front View.
 		>  Give a final touch on the requirements.
 
