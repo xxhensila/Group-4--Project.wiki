@@ -2,13 +2,13 @@ This is Klea Vreto's WIKI.
 
 # Week 1
 
-During the initial week, the team engaged in a discussion about the project's subject matter, during which I contributed my insights. Despite the lack of assigned duties, we made important determinations, including the selection of Xhensila Hoxha as the team leader. Within the current week, Xhensila will distribute tasks to each team member as per consensus.
+In the first week, we had a discussion about the project topic and I contributed my ideas. Although no tasks were assigned yet, we made significant decisions, including choosing Xhensila Hoxha as the team leader. Within the current week, Xhensila will allocate tasks to each member of the team.
 
-The team arrived at a collective agreement on a project that revolves around the creation of a website for managing a Pastry Shop, to be christened "Cake My Day". The website will specialize in sweets and candy and will cater to three distinct types of users.
+The team reached a consensus on a project that centers around the creation of a website for managing a Pastry Shop, to be named "Cake My Day". The website will specialize in sweets and candy and will cater to three distinct types of users.
 
-We have consented to conduct weekly meetings, during which each member will be accountable for their respective roles in the project. The forthcoming meeting is slated for March 28 at Epoka Campus, during which the group will elect the programming language for the project and apportion tasks to each member correspondingly.
+We have agreed to hold weekly meetings, where each member will be accountable for their respective roles in the project. The upcoming meeting is scheduled for March 28 at Epoka Campus, during which the group will choose the programming language for the project and delegate tasks to each member accordingly.
 
-Additionally, the team leader will furnish weekly progress reports on GitHub.
+Furthermore, the team leader will submit weekly progress reports on GitHub.
 
 # Week 2
 
