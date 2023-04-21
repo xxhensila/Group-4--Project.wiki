@@ -95,7 +95,10 @@ Our tasks are:
 - Create Behavioral Diagrams and Structural Diagrams
 
 # Week 4
-[Week 4 Report ... ]
+In this meeting we discussed about the projects requirements,for 2 of the views and types of the diagrams that we need to do. Also we needed to talk more about the roles of the admins and furnitors.
+
+Me, Ksenia and Xhensila are starting to work with the diagrams since that is what we are assigned to do.
+For this week thats all we did and we are expeted to get more work done next week.
 
 # Week 5
 [Week 5 Report ... ]
