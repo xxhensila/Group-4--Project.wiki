@@ -85,7 +85,21 @@ I have already started working because the most of the requirements are done and
 
 
 # Week 5
-[Week 5 Report ... ]
+We held a meeting at Epoka Campus where we discussed about behavioral and structural diagrams in details. We also discussed about several topics:
+* A final review on project’s requirements.
+* Customer’s front-end view.
+* “Log In” and “Register” forms.
+* Project Overview
+
+There were no tasks assigned for next week since it is midterms week but we made some important decisions. Also, everyone will keep working with their tasks so that some of them are done within week 6. 
+
+Some of the decisions are:
+* We reviewed the requirements for one final time.
+* We decided to work with the different types of diagrams on week 6.
+* We will end front-end code so we can start working with back-end code next week.
+
+Personally, I am still working with the diagrams and they will be done within this week so I can start my part in back-end code for the website.
+
 
 # Week 6
 [Week 6 Report ... ]
