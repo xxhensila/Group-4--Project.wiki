@@ -50,7 +50,20 @@ Following these discussions, we made several decisions, including:
 The next meeting is scheduled for Thursday, April 20, 2023, at Epoka Campus. Our next meeting's agenda includes discussing the overall progress of each member in their assigned tasks, reviewing the Requirements and Diagrams progress, and checking the front end code progress.
 
 # Week 5
-[Week 5 Report ... ]
+We held our meeting at Epoka Campus. All members were present and the following main topics were discussed:
+
+> * The project's diagrams, including behavioral and structural diagrams, in a more specific view.
+> * A very detailed discussion on the Customer's Front View.
+> * A brief discussion about the Project Overview.
+> * A brief introduction to the "Log In" and Register" forms and consider their validity.
+
+The following decisions were made during the meeting:
+
+> * Work further with different types of diagrams in week 6 based on the requirements done by Era.
+> * We decided to keep going with the login and register forms provided.
+> * No tasks assigned for week 5.
+> * We are considering ending some of the main tasks within week 6 and so on.
+> * The next meeting will be held on Friday, 28.04.2023, at Epoka Campus. The agenda will focus on discussing the progress of the main tasks and finalizing some of them, (including setting deadlines.)
 
 # Week 6
 [Week 6 Report ... ]
