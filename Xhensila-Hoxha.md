@@ -21,7 +21,7 @@ We made decisions to implement authentication on the register/log in page, and t
 
 > We agreed to use HTML, CSS, JavaScript (jQuery), and Bootstraps for the front end, and mostly PHP for the back end with a database linked on MYSQL. 
 
-I assigned tasks to gather information on types of requirements, research front-end Bootstraps, and gather information on other potential modules to each member. Our next meeting will be on Tuesday, 04.04.2023 at Epoka Campus to discuss requirements and progress on assigned tasks. I will show the group the sketches of the main pages, as it is my task for the week.
+I assigned tasks to gather information on types of requirements, research front-end Bootstraps, and gather information on other potential modules to each member. Our next meeting will be on Tuesday, 04.04.2023 at Epoka Campus to discuss requirements and progress on assigned tasks. I will show the group the sketches of the main pages of the website, as it is my task for the week.
 
 # Week 3
 During our team meeting, we discussed several important topics related to our website project. 
@@ -32,7 +32,7 @@ During our team meeting, we discussed several important topics related to our we
 
 > Additionally, we reviewed the front-end sketches that I designed. 
 
-Again, I assigned specific tasks to each member for the upcoming week and in general for the project, including documentation and back/front end code. We also set the agenda for our next meeting, which will be held on Wednesday, 12.04.2023 at Epoka Campus. During the next meeting, we will discuss the progress of each member's tasks, review the requirements that will be sent within the next week, and discuss the view for the other two modules. Overall, the meeting was productive, and we made important decisions that will help us move forward with the project.
+Again, I assigned specific tasks to each member for the upcoming week and in general for the project, including documentation and back/front end code. We also set the agenda for our next meeting, which will be held on Wednesday, 12.04.2023 at Epoka Campus. During the next meeting, we will discuss the progress of each member's tasks, review the requirements that will be sent within the next week, and discuss the view for the other two modules. My personal task is to design the sketch for the "Administrator" module view (dashboard). Overall, the meeting was productive, and we made important decisions that will help us move forward with the project.
 
 # Week 4
 During our team meeting on April 12, Wednesday, held at Epoka Campus, we discussed a range of topics related to our project. 
@@ -47,6 +47,7 @@ Following these discussions, we made several decisions, including:
 > * including a "Review" section in the Customer's Front View, 
 > * and giving a final touch to the requirements. 
 
+My personal task is to start the work with the diagrams.
 The next meeting is scheduled for Thursday, April 20, 2023, at Epoka Campus. Our next meeting's agenda includes discussing the overall progress of each member in their assigned tasks, reviewing the Requirements and Diagrams progress, and checking the front end code progress.
 
 # Week 5
@@ -61,9 +62,10 @@ The following decisions were made during the meeting:
 
 > * Work further with different types of diagrams in week 6 based on the requirements done by Era.
 > * We decided to keep going with the login and register forms provided.
-> * No tasks assigned for week 5.
 > * We are considering ending some of the main tasks within week 6 and so on.
-> * The next meeting will be held on Friday, 28.04.2023, at Epoka Campus. The agenda will focus on discussing the progress of the main tasks and finalizing some of them, (including setting deadlines.)
+> * The next meeting will be held on Friday, 28.04.2023, at Epoka Campus. The agenda will focus on discussing the progress of the main tasks and finalizing some of them, (including setting deadlines).
+
+For this week I have to continue with the diagrams' design and finish them soon, so that I can start coding in back-end along with Klea Karaj and Ksenia Muho.
 
 # Week 6
 [Week 6 Report ... ]
