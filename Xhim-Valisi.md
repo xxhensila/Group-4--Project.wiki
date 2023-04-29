@@ -41,7 +41,13 @@ As a result of these discussions, we made several decisions, which are as follow
 * My assigned task for this week is to create sketches for the "Log in" and "Register" forms.
 
 # Week 5
-[Week 5 Report ... ]
+
+During this meeting At Epoka Campus, we conducted a meeting where we had a detailed discussion about behavioral and structural diagrams. In addition, we talked about several topics, including the project's requirements, the customer's front-end view, and the "Log In" and "Register" forms. We also provided an overview of the project. Although no tasks were assigned for next week due to midterms, we made some important decisions, and everyone will continue to work on their tasks so that some of them can be completed by week 6.
+
+Among the decisions made were:
+* A final review of the project's requirements
+* the plan to work with different types of diagrams during week 6
+* and the decision to finish the front-end code to start working on the back-end code the following week.
 
 # Week 6
 [Week 6 Report ... ]
