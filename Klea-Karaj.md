@@ -101,7 +101,19 @@ Me, Ksenia and Xhensila are starting to work with the diagrams since that is wha
 For this week thats all we did and we are expeted to get more work done next week.
 
 # Week 5
-[Week 5 Report ... ]
+This week we discussed about different topics.
+One of the topics that we discussed were about the project's diagrams which are behavioral and structural. 
+We talked about the project requirements and about the Customer's front view as well.
+We also put attention to the 'Log In' and 'Register' forms.
+
+Since next week we have midterm exams no tasks were assigned but we had to continue doing what we were doing.
+Personally I am working on diagrams along with my teammates Ksenia and Xhensila.
+
+The decisions that were made this week:
+- Putting more work on diagrams
+- Log In and Register form were all good
+- Front View should be done within week 6
+- Doing most of the tasks within week 6
 
 # Week 6
 [Week 6 Report ... ]
