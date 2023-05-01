@@ -40,7 +40,7 @@ My work is to finish with the requirements. Everything is going well just some o
 After finishing with them we can start and work for the diagrams.
 
 # Week 5
-[Week 5 Report ... ]
+At a recent meeting at Epoka Campus, the team delved into a detailed discussion on both behavioral and structural diagrams. Among the topics discussed was a final review of the project requirements, specifically the "Log In" and "Register" forms for the customer's front-end view. Although no tasks were assigned for the upcoming midterm week, important decisions were made. I uploaded the first draft of the requirements of project. Additionally, the team will wrap up the front-end code to pave the way for back-end coding in the next week. As for the individual team members, one of them is currently focused on completing the diagrams within the week to facilitate their work on the website's back-end code.
 
 # Week 6
 [Week 6 Report ... ]
