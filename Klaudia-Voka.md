@@ -67,10 +67,20 @@ Decisions Made:
 My work for this week : Write a (Draft) Project Overview.
 
 # Week 5
-[Week 5 Report ... ]
+In this conversation, we discussed various aspects of our project. We decided to focus on the different types of diagrams in week 6 and reviewed the requirements that were completed earlier. We also decided to keep the login and register forms introduced by Xhim.
+
+Considering that next week is midterms' week, we agreed not to deliver any tasks for week 5. We discussed the deadline for the Customer's Front View and decided to end it by week 6. We also agreed to end some of our main tasks by week 6 to focus on coding the back end.
+
+Overall, we made several decisions related to the project's development, timeline, and scope.
 
 # Week 6
-[Week 6 Report ... ]
+In this week, we discussed various aspects of our project. We went into detail about the different behavioral diagrams, such as use case diagrams, activity diagrams, state diagrams, sequence diagrams, and collaboration diagrams. We also briefly touched on the structural diagrams and entity diagrams.
+
+We reviewed the front end code of the website and decided to make some changes and continue working on it for a couple of days before delivering it in the meeting of week 7. We also discussed the back end coding for the customer user and front end coding for the administrator user, which we plan to start after this week.
+
+We decided to finish some of our main tasks by the deadline of the meeting in week 7. These tasks include delivering the use case diagrams, continuing to work on activity diagrams, and delivering a final executive summary for our project.
+ 
+Tasks Assigned: -> Deliver a final "executive summary" for our project. 
 
 # Week 7
 [Week 7 Report ... ]
