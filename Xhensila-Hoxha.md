@@ -68,7 +68,14 @@ The following decisions were made during the meeting:
 For this week I have to continue with the diagrams' design and finish them soon, so that I can start coding in back-end along with Klea Karaj and Ksenia Muho.
 
 # Week 6
-[Week 6 Report ... ]
+In week 6, our Gelatin team had a productive meeting where we discussed and made decisions on various aspects of our project. We spent a considerable amount of time discussing the different behavioral diagrams. Additionally, we talked about the structural diagrams and entity diagrams.
+
+> * We also reviewed the front-end code of the website and decided to make some changes, which we agreed to work on for a few more days before delivering it in the meeting of week 7. 
+> * Furthermore, we discussed the back-end code for customer and administrator users, as well as the front-end view code for the administrator.
+
+We made some important decisions and I assigned new individual tasks for week 6. My personal task is to deliver "use case diagrams" and start working on activity diagrams.
+
+Overall, we had a successful meeting, and we concluded by setting the agenda for the next meeting, which will be held at the Epoka Campus on Wednesday 03.05.2023. 
 
 # Week 7
 [Week 7 Report ... ]
