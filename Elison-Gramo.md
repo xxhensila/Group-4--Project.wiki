@@ -61,9 +61,9 @@ For this week , my task is to continue working with Klea Vreto on Customer Front
 
 # Week 6
 
-This Week's Task: Working on the Customer Front-End view
-Collaborator: Klea Vreto
-Goal: Finishing the Customer Front-End view
+* This Week's Task: Working on the Customer Front-End view
+* Collaborator: Klea Vreto
+* Goal: Finishing the Customer Front-End view
 
 As all the other weeks, this week also we met and discussed for some important things about the project. Firstly, we postponed the deadline for finishing the front-end view due to some changes we did in last minute. So, my work for this week is to finish completely, together with Klea, Customer front-end view code. 
 
