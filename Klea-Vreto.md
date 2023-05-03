@@ -67,10 +67,18 @@ My task this week is to continue working with entity diagram and also discussing
 
 # Week 5
 
+For this week we discussed about project's diagrams. They are behavioral and structural ones. We also focused more on front-view and requirements. 
+We did an introduction about "Log In" and Register" forms and consider their validity.
 
+For this week , my task is to continue working on Customer Front-End view, together with my friend Elison. We are finishing it, so our friends can continue with back-end code. 
 
 # Week 6
-[Week 6 Report ... ]
+
+During this week, our team held a meeting where important topics were discussed. We had a major focus on the different behavioral diagrams and invested a considerable amount of time into examining them. Furthermore, we also had discussions about the structural diagrams and entity diagrams.
+
+We decided to do some changes at front-end view code, so it will be postponed for the next week. We also had discussions about the back-end code that would be utilized for both customer and administrator users. We went further to talk about the front-end view code for the administrator.
+
+My task for this week, with Elison,  is to completely finish front-end view code. 
 
 # Week 7
 [Week 7 Report ... ]
