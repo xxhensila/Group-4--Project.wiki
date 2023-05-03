@@ -48,10 +48,24 @@ We made important decisions regarding our progress and plans for the upcoming we
 My task for  this week is same as in the previous one, but this time with more progress. We started working on our ideas for the Customer's Front End View. 
 
 # Week 5
-[Week 5 Report ... ]
+
+We had a meeting at school, where we discussed the behavioral and structural diagrams in detail. We also talked about several topics, including the project requirements and the customer's front-end view. We discussed the "Log In" and "Register" forms, as well.
+
+While no tasks were assigned for the upcoming midterms week, we made some important decisions. Everyone agreed to continue working on their respective tasks. Some of the decisions made during the meeting include:
+
+* Reviewing the project requirements one final time
+* Focusing on the different types of diagrams during next week
+* Completing the front-end code 
+
+For this week , my task is to continue working with Klea Vreto on Customer Front-End view code, so our friends can continue with back-end code.
 
 # Week 6
-[Week 6 Report ... ]
+
+This Week's Task: Working on the Customer Front-End view
+Collaborator: Klea Vreto
+Goal: Finishing the Customer Front-End view
+
+As all the other weeks, this week also we met and discussed for some important things about the project. Firstly, we postponed the deadline for finishing the front-end view due to some changes we did in last minute. So, my work for this week is to finish completely, together with Klea, Customer front-end view code. 
 
 # Week 7
 [Week 7 Report ... ]
