@@ -42,19 +42,12 @@ We also decided on three essential user modules for the website, namely Admin, C
 Lastly, we went through the front-end sketches that Xhensila created and reviewed them together.
 
 My task for the whole project will be worked together with Elison Gramo and it consists of Customer's Front End View. 
-My task for this week is to gather ideas and information about creating Entity Diagrams. Here are the entity and their attributes:
+My task for this week is to gather ideas and information about creating data-flow diagrams. 
 
-* **Admin**: This entity represents the administrator of the pastry shop management system. The Admin entity would have access to all functionalities of the system and would be responsible for managing the system, including adding new products, updating product information, managing inventory, managing staff, managing orders, and generating reports.
+What is a data flow diagram?
 
-_Attributes of the Admin_ entity might include ID, username, password, name, email, and phone number.
-
-* **Customer**: This entity represents the customers of the pastry shop. The Customer entity would have access to functionalities such as browsing products, adding products to a cart, placing orders, and viewing order history.
-
-_Attributes of the Customer_ entity might include ID, username, password, name, email, phone number, and address.
-
-* **Furnitor  (Pastry Supplier)**: This entity represents the pastry suppliers that provide ingredients or finished products to the pastry shop. The Furnitor entity would have access to functionalities such as adding new products, updating product information, and managing inventory.
-
-_Attributes of the Furnitor_ entity might include ID, username, password, name, email, and phone number.
+A data flow diagram (DFD) maps out the flow of information for any process or system. 
+It uses defined symbols like rectangles, circles and arrows, plus short text labels, to show data inputs, outputs, storage points and the routes between each destination.
 
 
 # Week 4
@@ -73,7 +66,8 @@ Adding a "Review" section in the Customer's View.
 My task this week is to continue working with entity diagram and also discussing/working with Elison for the Customer's Front View.
 
 # Week 5
-[Week 5 Report ... ]
+
+
 
 # Week 6
 [Week 6 Report ... ]
