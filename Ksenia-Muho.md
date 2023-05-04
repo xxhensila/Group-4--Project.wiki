@@ -102,7 +102,23 @@ Personally, I am still working with the diagrams and they will be done within th
 
 
 # Week 6
-[Week 6 Report ... ]
+This week we had an online meet through Google meet platform where we discussed several topics:
+
+* Detailed discussion about behavioral diagrams
+* General discussion about structural and entity diagrams
+* Final view of the website
+* Back end code
+* Front end view of the administrator
+* Implementation technology and executive summary
+* Discussion about “Work Draft” that we are going to send within this week
+
+We made some important decisions:
+* Make some changes to front-end code
+* Deliver use case diagrams and continue with activity diagrams
+* Start coding in back-end for customer user and back-end for administrator user
+
+We all got our tasks for this week and mine was to deliver use case diagrams and start working with activity diagrams. I finished all of the use case diagrams that I was assigned and I also delivered some activity diagrams. The rest will be finished for next week as well as the other tasks that will be assigned.
+
 
 # Week 7
 [Week 7 Report ... ]
