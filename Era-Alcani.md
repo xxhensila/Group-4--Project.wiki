@@ -43,7 +43,11 @@ After finishing with them we can start and work for the diagrams.
 At a recent meeting at Epoka Campus, the team delved into a detailed discussion on both behavioral and structural diagrams. Among the topics discussed was a final review of the project requirements, specifically the "Log In" and "Register" forms for the customer's front-end view. Although no tasks were assigned for the upcoming midterm week, important decisions were made. I uploaded the first draft of the requirements of project. Additionally, the team will wrap up the front-end code to pave the way for back-end coding in the next week. As for the individual team members, one of them is currently focused on completing the diagrams within the week to facilitate their work on the website's back-end code.
 
 # Week 6
-[Week 6 Report ... ]
+In our previous meeting, we extensively discussed the different types of diagrams used in software development, including behavioral, structural, and entity diagrams. Additionally, we talked about the final view of the website's front-end and back-end code for both the user and the administrator.
+
+During the meeting, we made several important decisions. Firstly, we decided to make some changes to the front-end of the website and agreed to work on these changes for a few more days. We also decided to deliver the use case diagrams and continue working on activity diagrams. Another decision we made was to commence coding for the back-end for the 'customer user' and the front-end for the 'administrator user' after this week. Finally, we agreed to finish some of our primary tasks by the deadline of the meeting in week 7.
+
+As for my responsibilities, I was assigned to review and make necessary changes to the requirements since some changes were made in the code part. Additionally, I was tasked with uploading another draft of the requirements onto the project.
 
 # Week 7
 [Week 7 Report ... ]
