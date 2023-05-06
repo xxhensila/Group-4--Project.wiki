@@ -50,7 +50,16 @@ Among the decisions made were:
 * and the decision to finish the front-end code to start working on the back-end code the following week.
 
 # Week 6
-[Week 6 Report ... ]
+
+During our Google Meet session this week, we covered a variety of topics. These included a thorough examination of behavioral diagrams, as well as more general conversations about structural and entity diagrams. We also reviewed the final version of our website, discussed both front-end and back-end code, and took a closer look at the administrator's view. We also talked about the implementation technology and gave a brief summary of our plans. Finally, we discussed our upcoming "Work Draft," which will be sent out soon. 
+
+During our meeting, we made some important decisions, such as:
+* making changes to the front-end code 
+* delivering use case diagrams, 
+* and continuing with activity diagrams. 
+Additionally, we decided to begin coding the back-end for both customer users and administrator users.
+
+My task for this week is to deliver a final "Description about the technology implemented" in our project.
 
 # Week 7
 [Week 7 Report ... ]
