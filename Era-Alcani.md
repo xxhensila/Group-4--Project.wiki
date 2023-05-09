@@ -50,7 +50,9 @@ During the meeting, we made several important decisions. Firstly, we decided to 
 As for my responsibilities, I was assigned to review and make necessary changes to the requirements since some changes were made in the code part. Additionally, I was tasked with uploading another draft of the requirements onto the project.
 
 # Week 7
-[Week 7 Report ... ]
+During the meeting, we had a detailed discussion about the state diagrams that we need to deliver for the project. We also reviewed the tasks that were assigned last week, which included the "Description of the technology implemented" and "Executive summary" of our project, as well as the "Product-Service Description", which was a continuation of the requirements documentation. We discussed the requirement analysis that we need to deliver this week and decided to post another draft of requirements since we made some changes.
+
+We also discussed that since the front-end code is completed, we can work faster on the back-end code. We agreed to complete the state diagrams and requirements analysis, as well as deliver a new draft of requirements. As part of my contribution, I updated the requirements draft and worked on the requirement analysis with Ksenia, Xhensila, and Klea Karaj. Ksenia and Xhensila worked on the user scenarios while Klea Karaj and I worked on the user cases.
 
 # Week 8
 [Week 8 Report ... ]
