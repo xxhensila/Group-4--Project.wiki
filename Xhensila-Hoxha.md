@@ -78,7 +78,14 @@ We made some important decisions and I assigned new individual tasks for week 6.
 Overall, we had a successful meeting, and we concluded by setting the agenda for the next meeting, which will be held at the Epoka Campus on Wednesday 03.05.2023. 
 
 # Week 7
-[Week 7 Report ... ]
+In our Gelatin team meeting on May 3rd, we discussed various aspects of our project. 
+> * We reviewed the tasks assigned from the previous week, such as the "Description of the technology implemented" and "Executive summary" of our project, and discussed the next step, which is the "Product-Service Description". 
+> * We talked about the front-end code, which has been completed for the website and the administrator. 
+> * We discussed the requirement analysis that we need to deliver and decided to post another draft of requirements since we made some changes. 
+
+We talked about the state diagrams that we will be delivering this week.
+> 1. We talked about the sequence and collaboration diagrams that we are going to deliver within the next week.
+> 2. We made some decisions, including completing the state diagrams, delivering the requirements analysis and a new draft of requirements, and concluding most of Chapter 2 of our documentation.
 
 # Week 8
 [Week 8 Report ... ]
