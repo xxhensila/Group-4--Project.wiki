@@ -137,7 +137,17 @@ The decisions we made were:
 My task for this week was to work on some activity diagrams and the requirements analysis for the project.
 
 # Week 7
-[Week 7 Report ... ]
+Since we are delivering this week the state diagrams we took a briefly discussion about them. We also mentioned the "Description of the technology implemented" and "Executive Summary", these were last weeks tasks.
+Then touched the sequence diagrams and collaboration diagrams topic as well and also for the front end code.
+Since this week we have new tasks we brought up the requirement analysis that we will deliver.
+
+This weeks decisions were:
+- Starting to work fast on back end
+- State diagrams must be delivered
+- Also the requirements analysis, new draft of requirements
+- Working on documentation
+
+My task for this week is to work on requirements analysis and back end code, for which I have to work with my team mates Ksenia Muho and Xhensila Hoxha.
 
 # Week 8
 [Week 8 Report ... ]
