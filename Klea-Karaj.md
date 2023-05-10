@@ -116,7 +116,25 @@ The decisions that were made this week:
 - Doing most of the tasks within week 6
 
 # Week 6
-[Week 6 Report ... ]
+This week we did a lot of discussions. 
+The first thing we discussed was about the behavioral diagrams which include:
+- Use Case diagrams
+- Activity diagrams
+- State diagrams
+- Sequence diagrams
+- Collaboration diagrams
+
+Then we did a general discussion related to structural diagrams and entity diagrams.
+Another thing we brought up was the front end of the website, front end of administrator.
+Then we discussed for the back end code.
+
+The decisions we made were:
+- Changing some front end codes
+- We should continue working on activity diagrams
+- Start coding in dhe back end after this week
+- Finishing some of the main tasks
+
+My task for this week was to work on some activity diagrams and the requirements analysis for the project.
 
 # Week 7
 [Week 7 Report ... ]
