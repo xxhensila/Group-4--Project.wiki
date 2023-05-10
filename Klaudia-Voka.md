@@ -83,7 +83,17 @@ We decided to finish some of our main tasks by the deadline of the meeting in we
 Tasks Assigned: -> Deliver a final "executive summary" for our project. 
 
 # Week 7
-[Week 7 Report ... ]
+The group discussed various aspects of their project, including state diagrams, technology implementation, executive summary, product-service description, sequence diagrams, collaboration diagrams, and front-end code. They also talked about the requirement analysis, which they plan to deliver as a task in the current week, and decided to post another draft of requirements since they made some changes. The group made some decisions, including coding the back-end at a faster pace, completing the state diagrams, delivering the requirements analysis completely along with a new draft of requirements, and working further to conclude most of chapter 2 of their documentation.
+
+Tasks Assigned -> 
+DESIGN activity diagrams:
+1.customer adds item to card,
+2.customer edits their details
+
+DESIGN state diagrams:
+1.product
+2.categories
+Deliver a “Product-Service Description” for the documentation part.
 
 # Week 8
 [Week 8 Report ... ]
