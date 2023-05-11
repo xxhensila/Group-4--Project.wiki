@@ -121,7 +121,24 @@ We all got our tasks for this week and mine was to deliver use case diagrams and
 
 
 # Week 7
-[Week 7 Report ... ]
+During this week’s meeting we discussed about several topics like:
+
+* State diagrams
+* Description of the technology implemented and executive summary
+* Product-service description
+* Sequence and collaboration diagrams
+* Front end code 
+* Requirements analysis which are continued
+
+We also made some important decisions regarding the project which I am listing below:
+
+* Back end code will be finished during weeks 7-8
+* Deliver all state diagrams
+* Deliver requirements analysis completed
+* Conclude most of chapter 2 of documentation
+
+My task for this week was to work with requirements analysis together with Era Alcani, Klea Karaj and Xhensila Hoxha. We worked and we have almost completed that part. I also have to keep working with back-end code which will be concluded soon.
+
 
 # Week 8
 [Week 8 Report ... ]
