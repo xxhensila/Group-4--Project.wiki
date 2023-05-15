@@ -87,8 +87,22 @@ We talked about the state diagrams that we will be delivering this week.
 > 1. We talked about the sequence and collaboration diagrams that we are going to deliver within the next week.
 > 2. We made some decisions, including completing the state diagrams, delivering the requirements analysis and a new draft of requirements, and concluding most of Chapter 2 of our documentation.
 
+My personal task is to work on the requirements analysis (more specifically to do half of the user scenarios and extend them). Also, to work in a faster pace with the back-end code (website).
+
 # Week 8
-[Week 8 Report ... ]
+On 10.05.2023, we convened a meeting on Google Meet, with me as the moderator. 
+During the meeting, we:
+* > discussed the upcoming delivery of various diagrams, 
+* > discussed about the structure of our documentation, and chapter pending chapters (2, 4, 5, and 6). 
+
+We also revisited our non-functional requirements and made decisions:
+* > to ensure the completion of the back-end code and Chapter 2 within the week,
+* > to deliver the sequence diagrams, 
+* > to submit a new draft focusing on non-functional diagrams, 
+* > and to initiate the design of collaboration diagrams in week 8. 
+
+Our next meeting is scheduled for Wednesday 17.05.2023 on Google Meet, where we will discuss the progress of sequence diagrams, the delivery of Chapter 2, and updates to the back-end code.
+My personal task is to finish my part of the back-end code and create a sequence diagram: "create an administrator account".
 
 # Week 9
 [Week 9 Report ... ]
