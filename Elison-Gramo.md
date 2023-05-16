@@ -68,11 +68,42 @@ For this week , my task is to continue working with Klea Vreto on Customer Front
 As all the other weeks, this week also we met and discussed for some important things about the project. Firstly, we postponed the deadline for finishing the front-end view due to some changes we did in last minute. So, my work for this week is to finish completely, together with Klea, Customer front-end view code. 
 
 # Week 7
-[Week 7 Report ... ]
+
+Given that we will be presenting the state diagrams this week, we had a brief discussion about them. We also talked about the "Description of the technology implemented" and the "Executive Summary," which were tasks from last week. Additionally, we covered the topics of sequence diagrams, collaboration diagrams, and the front-end code. As we have new tasks this week, we addressed the requirement analysis that we will be delivering.
+
+The decisions made for this week include:
+
+1. Focusing on the back end and working on it swiftly.
+2. Ensuring the delivery of the state diagrams.
+3. Creating a new draft of requirements as part of the requirements analysis.
+4. Engaging in documentation work.
+
+My personal task of week 7 is to create an activity diagram and a state diagram. 
+
+* DESIGN activity diagram:
+>*  customer updates quantity of products in their card
+* DESIGN state diagram:
+>*  feedback
 
 # Week 8
-[Week 8 Report ... ]
 
+During our Google Meet session this week, we held several discussions regarding the following topics:
+
+* We dedicated significant time to discussing the upcoming delivery of various diagrams.
+
+* We focused on the structure and content of our documentation, particularly addressing Chapters 2, 4, 5, and 6 that were still pending.
+
+* We revisited our non-functional requirements and made a series of decisions:
+
+> * a. Ensuring the completion of the back-end code and Chapter 2 by the end of this week.
+
+> * b. Committing to delivering the sequence diagrams as planned.
+
+> * c. Planning to present a new draft that specifically emphasizes non-functional diagrams.
+
+> * d. Initiating the design process for collaboration diagrams during the eighth week.
+
+The task that was given to me this week is to design a sequence diagram for creating a new ``product``.
 # Week 9
 [Week 9 Report ... ]
 
