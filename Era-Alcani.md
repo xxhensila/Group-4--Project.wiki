@@ -55,7 +55,11 @@ During the meeting, we had a detailed discussion about the state diagrams that w
 We also discussed that since the front-end code is completed, we can work faster on the back-end code. We agreed to complete the state diagrams and requirements analysis, as well as deliver a new draft of requirements. As part of my contribution, I updated the requirements draft and worked on the requirement analysis with Ksenia, Xhensila, and Klea Karaj. Ksenia and Xhensila worked on the user scenarios while Klea Karaj and I worked on the user cases.
 
 # Week 8
-[Week 8 Report ... ]
+During the meeting, we had a detailed discussion regarding the additional diagrams that need to be delivered this week. We also revisited the non-functional requirements and came to a consensus on creating a new draft that emphasizes them. Additionally, we decided to document the individual contributions of each group member regarding the work completed and pending.
+
+Several decisions were made during the meeting. Firstly, it was agreed that the back-end code must be finalized by the end of this week. Secondly, the sequence diagrams should also be completed and delivered within the same timeframe. Furthermore, we determined that a new draft of the requirements chapter, with a specific focus on the non-functional diagrams and their originality, needs to be submitted by the end of the week.
+
+As for my part, I have incorporated the latest updates provided by the project into the requirement draft.
 
 # Week 9
 [Week 9 Report ... ]
