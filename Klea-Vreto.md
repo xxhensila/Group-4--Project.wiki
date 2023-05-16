@@ -81,10 +81,33 @@ We decided to do some changes at front-end view code, so it will be postponed fo
 My task for this week, with Elison,  is to completely finish front-end view code. 
 
 # Week 7
-[Week 7 Report ... ]
+
+During our Gelatin team meeting on May 3rd, we covered various aspects of our project. We went over the tasks that were assigned in the previous week, such as providing a detailed explanation of the implemented technology and creating an executive summary for our project. Additionally, we discussed the upcoming step, which involves creating a description for the product-service.
+
+Our conversation also touched upon the progress made in the front-end development, specifically for both the website and the administrative components. Furthermore, we deliberated on the requirement analysis that needs to be delivered and agreed to revise our requirements by creating another draft due to some modifications.
+
+Additionally, we addressed the state diagrams that are scheduled to be completed and delivered within this week. We also discussed the sequence and collaboration diagrams, which are slated for delivery within the upcoming week.
+
+Several decisions were made during the meeting. These included ensuring the completion of the state diagrams, delivering the requirement analysis along with a new draft of requirements, and finalizing most of Chapter 2 in our documentation.
+
+My task for this week is to design an activity diagram about the customer which deletes items from their cards and to design a state diagram for making an order.
 
 # Week 8
-[Week 8 Report ... ]
+
+This week, we gathered for a meeting on Google Meet. Throughout the meeting, we engaged in the following discussions:
+
+* We extensively covered the imminent delivery of various diagrams.
+
+* We deliberated on the structure of our documentation and addressed the pending chapters, specifically Chapters 2, 4, 5, and 6.
+
+* We revisited our non-functional requirements and reached a series of decisions:
+
+>*  Ensuring the completion of the back-end code and Chapter 2 within the current week.
+>*  Committing to deliver the sequence diagrams.
+>*  Planning to present a fresh draft that focuses on non-functional diagrams.
+>*  Initiating the design process for collaboration diagrams in week 8.
+
+My personal task for this week is to design a sequence diagram about creating a new ``category``. 
 
 # Week 9
 [Week 9 Report ... ]
