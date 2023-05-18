@@ -96,8 +96,8 @@ DESIGN state diagrams:
 Deliver a “Product-Service Description” for the documentation part.
 
 # Week 8
-[Week 8 Report ... ]
-
+During a Google Meet meeting, the grop leader and participants discussed several important topics. They talked about the upcoming delivery of various diagrams and the structure of their documentation, particularly focusing on pending chapters 2, 4, 5, and 6. Non-functional requirements were also revisited, resulting in decisions to complete the back-end code and Chapter 2 within the week, deliver the sequence diagrams, submit a new draft emphasizing non-functional diagrams, and initiate the design of collaboration diagrams in week 8. The next meeting is scheduled for Wednesday, May 17, 2023, on Google Meet, where they will review the progress of the sequence diagrams, the delivery of Chapter 2, and updates to the back-end code. 
+My task for this week is to finish chapter 2.
 # Week 9
 [Week 9 Report ... ]
 
