@@ -150,7 +150,15 @@ This weeks decisions were:
 My task for this week is to work on requirements analysis and back end code, for which I have to work with my team mates Ksenia Muho and Xhensila Hoxha.
 
 # Week 8
-[Week 8 Report ... ]
+This week we discussed about the diagrams that we still need to work on for this week. Since there are 4 more chapters to work on we had to check on its structure in order to make the documentation as it should be. This week a new draft of non-functional requirements will be delivered. 
+
+One of the members was not able to fulfill their task so I was assigned to create the state diagram of the Supplier.
+
+The upcoming week we have to work with the back-end code and to finish it.
+Chapter 2 is going to be done and the sequence diagrams will be delivered this week.
+We are also going to work with the collaboration diagrams.
+
+For this week my task is to work with Collaboration Diagrams.
 
 # Week 9
 [Week 9 Report ... ]
