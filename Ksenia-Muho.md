@@ -141,7 +141,18 @@ My task for this week was to work with requirements analysis together with Era A
 
 
 # Week 8
-[Week 8 Report ... ]
+This week we discussed in detail about the diagrams that we are going to deliver. We also discussed about the overall structure of the documentation and the chapters that will be finished (2, 4, 5 and 6), non-functional requirements and the work that everyone had completed and not. 
+
+Since some of the members had not completed their tasks, I was assigned to design the state diagram for the administrator.
+
+We made some important decisions as well:
+* Back-end code will be completed this week.
+* Chapter 2 will be completed this week.
+* All sequence diagrams will be delivered this week.
+* A new draft of the requirements chapter will be submitted this week.
+* Collaboration diagrams will be designed this week as well.
+
+My personal task for this week is to design collaboration diagrams together with Klea Karaj. Also I have to get done with the state diagram that was left.
 
 # Week 9
 [Week 9 Report ... ]
