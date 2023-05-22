@@ -105,7 +105,14 @@ Our next meeting is scheduled for Wednesday 17.05.2023 on Google Meet, where we 
 My personal task is to finish my part of the back-end code and create a sequence diagram: "create an administrator account".
 
 # Week 9
-[Week 9 Report ... ]
+During our last meeting, we discussed the completion of tasks assigned to each team member. 
+We also addressed the upcoming diagrams to be delivered, including Data Flow, Collaboration, Entity, and Structural diagrams. 
+
+* > Decisions were made to focus on diagram design for the week, send a draft of the documentation, and ensure the delivery of Collaboration, Database Schema Design, Data Flow, and some structural diagrams. 
+
+> * Specific tasks were assigned to each member accordingly. 
+
+The next meeting is scheduled for May 23 to review the progress on the diagram designs and discuss the overall project progress. My personal task is to design a Data Flow Diagram for the customer.
 
 # Week 10
 [Week 10 Report ... ]
