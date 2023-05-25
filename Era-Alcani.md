@@ -62,7 +62,18 @@ Several decisions were made during the meeting. Firstly, it was agreed that the 
 As for my part, I have incorporated the latest updates provided by the project into the requirement draft.
 
 # Week 9
-[Week 9 Report ... ]
+During this week's meeting, we discussed the completion status of the tasks and also reviewed the upcoming diagrams that need to be delivered next week. These diagrams include the Data Flow, Collaboration, Entity, and Structural diagrams. We reassigned the unfinished activity diagram from last week and discussed the overall progress of the project, particularly focusing on the code and documentation.
+
+Based on the meeting discussions, we made the following decisions:
+
+- All the tasks for this week will be dedicated to designing the diagrams, with a specific emphasis on delivering the collaboration diagrams by the end 
+  of the week.
+- The team leader will send a draft of the documentation, which will include all the assigned tasks completed up until this week.
+- The Database Schema Design, along with its related diagram, must be completed and delivered by the end of the week.
+- The Data Flow Diagrams should also be sent within this week.
+- Additionally, certain types of structural diagrams will be sent by week 9.
+
+Regarding my responsibilities, I have been tasked with designing the Database Schema Design and Entity Relation Diagram.
 
 # Week 10
 [Week 10 Report ... ]
