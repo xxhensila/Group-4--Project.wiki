@@ -155,7 +155,23 @@ We made some important decisions as well:
 My personal task for this week is to design collaboration diagrams together with Klea Karaj. Also I have to get done with the state diagram that was left.
 
 # Week 9
-[Week 9 Report ... ]
+This week during our meeting we discussed about the following topics:
+
+* Tasks that were done and were not, specifically by each member of the group.
+* Other diagrams which we are going to deliver in the next week: Data Flow, Collaboration, Entity and Structural. 
+* We reassigned the last activity diagram that was a left on task from last week.
+* Overall progress of the project in the code and documentation part.
+
+We also made several decisions which I will write down:
+* Decision 1: All the tasks should be focused on the design of the diagrams for this week.
+* Decision 2: The leader is going to send a draft of the documentation, where all the tasks assigned till this week are being included.
+* Decision 3: The last type of the behavioral diagrams: collaboration diagrams must be delivered within the week.
+* Decision 4: The Database Schema Design and the diagram related to that, must be delivered within the week.
+* Decision 5: The Data Flow Diagrams are to be send within the week.
+* Decision 6: Some types of the structural diagrams are also going to be send within the week 9.
+
+My task for this week was to complete collaboration diagrams together with Klea Karaj, which we did. I also had to finish my part of the back-end code which was the admin panel. This part is completed and fully functional.
+
 
 # Week 10
 [Week 10 Report ... ]
