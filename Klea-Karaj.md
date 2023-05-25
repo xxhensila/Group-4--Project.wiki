@@ -150,18 +150,26 @@ This weeks decisions were:
 My task for this week is to work on requirements analysis and back end code, for which I have to work with my team mates Ksenia Muho and Xhensila Hoxha.
 
 # Week 8
-This week we discussed about the diagrams that we still need to work on for this week. Since there are 4 more chapters to work on we had to check on its structure in order to make the documentation as it should be. This week a new draft of non-functional requirements will be delivered. 
+This week we discussed the diagrams that we still need to work on for this week. Since there are 4 more chapters to work on we had to check on its structure in order to make the documentation as it should be. This week a new draft of non-functional requirements will be delivered. 
 
 One of the members was not able to fulfill their task so I was assigned to create the state diagram of the Supplier.
 
-The upcoming week we have to work with the back-end code and to finish it.
+In the upcoming week, we have to work with the back-end code and finish it.
 Chapter 2 is going to be done and the sequence diagrams will be delivered this week.
 We are also going to work with the collaboration diagrams.
 
 For this week my task is to work with Collaboration Diagrams.
 
 # Week 9
-[Week 9 Report ... ]
+During the meeting, we focused on several topics. Firstly, we reviewed the progress of each group member's tasks, identifying completed and pending tasks. Additionally, we discussed the upcoming diagrams to be delivered next week, which include Data Flow, Collaboration, Entity, and Structural diagrams. We also assigned the remaining activity diagram from the previous week to ensure its completion. Another significant point of discussion was the overall progress of the project, encompassing both the code implementation and documentation aspects. This meeting allowed us to assess our current status and plan accordingly for the next steps of the project.
+
+
+During the meeting, it was noted that Xhim Valisi had not completed their assigned task, which involved designing the sequence diagrams for updating the category and product. As a result, the group had to reorganize the work distribution among the other members. I was then assigned to design the sequence diagram for updating the product, while Ksenia Muho was assigned to design the sequence diagram for updating the category. This adjustment ensured that the tasks were reassigned promptly and that the project could continue smoothly with the involvement of all group participants.
+
+
+During the meeting, several decisions were made to ensure the smooth progress of the project. Decision 1 focused on dedicating all tasks to the design of diagrams for the current week. Decision 2 entailed the leader sending a draft of the documentation, encompassing all tasks assigned up until this point. Decision 3 emphasized the need to deliver the collaboration diagrams within the week. Furthermore, Decision 4 highlighted the importance of completing the Database Schema Design and the related diagram within the same timeframe. Decision 5 mandated the submission of the Data Flow Diagrams within the week as well. Lastly, Decision 6 determined that certain types of structural diagrams would also be sent before the end of the week. These decisions aimed to ensure that the necessary tasks were completed within the designated time frame, allowing the project to progress effectively.
+
+For this week I was assigned to design a collaboration diagram.
 
 # Week 10
 [Week 10 Report ... ]
