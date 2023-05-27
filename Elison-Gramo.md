@@ -105,8 +105,21 @@ During our Google Meet session this week, we held several discussions regarding 
 
 The task that was given to me this week is to design a sequence diagram for creating a new ``product``.
 # Week 9
-[Week 9 Report ... ]
+
+During our meeting this week, we had a wide-ranging discussion covering various subjects. We delved into the progress of the tasks and examined the diagrams that are scheduled to be submitted next week, including the Data Flow, Collaboration, Entity, and Structural diagrams. Additionally, we reassigned the unfinished activity diagram from the previous week and had an in-depth conversation about the overall project progress, with a specific focus on the code and documentation.
+
+As a result of our fruitful discussions in the meeting, we arrived at the following conclusions:
+
+>*  Our primary focus for this week will be devoted to designing the diagrams, with a strong emphasis on completing and delivering the collaboration diagrams by the end of the week.
+> * The team leader will share an initial draft of the documentation, which will encompass all the assigned tasks completed up until this stage.
+>*  It is expected that the Database Schema Design, along with its associated diagram, will be completed and delivered by the end of this week.
+> * The Data Flow Diagrams are also expected to be submitted within the current week.
+
+My personal task for this week is to design a data flow diagram about supplier. 
 
 # Week 10
 [Week 10 Report ... ]
 
+
+***
+> 
