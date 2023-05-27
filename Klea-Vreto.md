@@ -110,7 +110,23 @@ This week, we gathered for a meeting on Google Meet. Throughout the meeting, we 
 My personal task for this week is to design a sequence diagram about creating a new ``category``. 
 
 # Week 9
-[Week 9 Report ... ]
+
+During our meeting this week, we covered a range of topics. We delved into the progress of tasks and examined the diagrams that are scheduled to be submitted next week, such as the Data Flow, Collaboration, Entity, and Structural diagrams. We also reassigned the incomplete activity diagram from the previous week and discussed the overall advancement of the project, with a specific focus on the code and documentation aspects.
+
+Based on our discussions during the meeting, we reached the following conclusions:
+
+* 1.  The tasks for this week will solely concentrate on designing the diagrams, giving particular attention to completing and delivering the collaboration diagrams by the week's end.
+* 2.  The team leader will share a preliminary version of the documentation, encompassing all the assigned tasks completed up until this point.
+* 3. The completion and delivery of the Database Schema Design, including the associated diagram, is expected by the end of this week.
+* 4.  The Data Flow Diagrams should also be sent within the current week.
+* 5.  Furthermore, certain types of structural diagrams are slated for submission by week 9.
+
+My task for this week is to design a Data Flow diagram for the administrator.
+
+
+
+
+Regenerate response
 
 # Week 10
 [Week 10 Report ... ]
