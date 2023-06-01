@@ -172,15 +172,5 @@ During the meeting, several decisions were made to ensure the smooth progress of
 For this week I was assigned to design a collaboration diagram.
 
 # Week 10
-During our meeting, we discussed the database schema and constructed the entity relation diagram. We also worked on collaboration diagrams and established logical connections based on the sequence diagrams. Additionally, we reviewed the data flow diagrams.
 
-Due to improvements in the code, we made some changes and assigned new activity diagrams. We also reassigned an activity diagram that was left unfinished and discussed the design of the component diagram and complete object diagram.
-
-In terms of progress, we posted the code and had a discussion about the overall progress in the documentation part. However, Xhim Valisi and Klaudia Voka did not complete their assigned tasks. Xhim Valisi was responsible for designing the complete object diagram and an activity diagram for customers viewing their transaction history, while Klaudia Voka was in charge of the component diagram. We decided to reassign these tasks to other group members for completion in the upcoming week.
-
-We made several decisions during the meeting. Firstly, we agreed to focus solely on the documentation part until the presentation day. As there were multiple tasks that needed to be redone, the leader decided to postpone the posting of the documentation draft for this week. Additionally, we set a goal to deliver almost all the diagrams, including the deployment diagram, class diagrams, object diagrams, and component diagrams, within this week. Moreover, it was decided that the implementation technology print views must be completed and submitted within the week.
-
-In light of some new changes in the code, we also recognized the need to review certain types of diagrams. Overall, we have been actively working on refining and documenting our project.
-
-This week I was assigned to create the deployment diagram and then the relation between classes(Class Diagram).
 
