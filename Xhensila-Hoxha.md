@@ -115,5 +115,12 @@ We also addressed the upcoming diagrams to be delivered, including Data Flow, Co
 The next meeting is scheduled for May 23 to review the progress on the diagram designs and discuss the overall project progress. My personal task is to design a Data Flow Diagram for the customer.
 
 # Week 10
-[Week 10 Report ... ]
+In our 10th meeting as the Gelatin team we discussed several important topics. We had fruitful discussions about the database schema, collaboration diagrams, and data flow diagrams. 
 
+* > During the meeting, we assigned new activity diagrams and reassigned incomplete tasks to ensure progress for the following week. 
+* > As a collective decision, we agreed to shift our focus solely to the documentation part until the presentation day. 
+* > We aimed to deliver various diagrams, including deployment diagrams, class diagrams, object and component diagrams, and implementation technology views within the week. 
+
+Considering the need for task redos, I decided to postpone the posting of the documentation draft for this week. We concluded the meeting by scheduling our next session on Wednesday, next week, where we will assess our overall progress, discuss any remaining changes, and assign final tasks accordingly.
+
+My task for the week is to create one of the class diagrams.
