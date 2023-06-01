@@ -172,5 +172,15 @@ During the meeting, several decisions were made to ensure the smooth progress of
 For this week I was assigned to design a collaboration diagram.
 
 # Week 10
+This week we discussed about the database chema and entity relation diagram construction that was done. Also we took a look at the collaboration diagrams and logical connection based on sequence diagrams. We still had room for improvements so after that we assigned new activity diagrams.Also we discussed about the code overall.
 
+Several decisions were made this week:
+- Focus should be on documentation
+- The post of document will be postpones due to the tasks that need to be redone
+- Almost all diagrams should be posted
+- Review of some diagrams
+
+This week I was assigned to crate 2 diagrams
+- Deployment diagram
+- Class diagram - relation between classes
 
