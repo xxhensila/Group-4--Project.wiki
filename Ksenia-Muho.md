@@ -174,5 +174,17 @@ My task for this week was to complete collaboration diagrams together with Klea 
 
 
 # Week 10
-[Week 10 Report ... ]
+This week, during our meeting we discussed several topics about database schema, entity relation diagram, collaboration diagrams, logical connections, sequence and data flow diagrams. Almost all of the diagrams were considered and discussed.  The code was completed and posted.
+
+There were some decisions made which are listed below:
+* From this meeting till the presentation day, the focus is only on the documentation part.
+* Since there were many tasks that were to be redone, the leader postponed the post of the documentation draft for this week.
+* Almost all the diagrams should be delivered in this week, considering the deployment diagram, class diagrams, object and components diagrams.
+* The implementation technology print views must be delivered within the week.
+* Some types of diagrams have to be reviewed because of some new changes in the code.
+
+Overall, the meeting focused on the progress of the project, particularly in terms of documentation. The incomplete tasks were addressed, and new assignments were made to ensure their completion.
+
+My personal task for this week is to design class diagram 1 which consists of attributes and methods list for each class so I worked on it.
+
 
