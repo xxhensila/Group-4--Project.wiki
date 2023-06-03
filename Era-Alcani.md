@@ -76,5 +76,11 @@ Based on the meeting discussions, we made the following decisions:
 Regarding my responsibilities, I have been tasked with designing the Database Schema Design and Entity Relation Diagram.
 
 # Week 10
-[Week 10 Report ... ]
+During our recent meeting, we discussed various aspects of our project, including the construction of the database schema and entity relationship diagram. We also talked about collaboration diagrams and established logical connections based on sequence diagrams. Additionally, we reviewed the data flow diagrams and made improvements where necessary.
+
+In terms of task assignments, we created new activity diagrams to accommodate the enhancements we made. We also reassigned an activity diagram that had been left unfinished. Furthermore, we discussed the design of the component diagram and completed the object diagram. We posted the code and had a comprehensive discussion regarding the overall progress of the documentation.
+
+Based on our discussions, we decided to focus solely on the documentation this week. Due to the need for several tasks to be redone, the leader postponed the release of the documentation draft until next week. We aim to deliver almost all of the diagrams this week, including the deployment diagram, class diagrams, object diagrams, and component diagrams.
+
+Regarding my specific responsibilities, I have been tasked with constructing the Activity Diagrams for two specific actions: "Admin contacts suppliers" and "Admin deletes suppliers."
 
